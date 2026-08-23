@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873925557958",
+    "project_id": "relayengineering-286fa",
+    "storage_bucket": "relayengineering-286fa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873925557958:android:43c298952bc439bcd9a1c7",
+        "android_client_info": {
+          "package_name": "com.example.relay_engineering"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFwg42ZBg8zFx5cQRxUAOB8P3ojr1UEtc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
